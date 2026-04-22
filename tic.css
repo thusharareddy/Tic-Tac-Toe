@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* BACKGROUND */
+body {
+    background: linear-gradient(135deg, #EAD7A1, #F3E5AB);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* MAIN LAYOUT */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TITLE */
+h1 {
+    font-size: 2.5rem;
+    color: #1F2937;
+    margin-bottom: 1vmin;
+    letter-spacing: 1px;
+}
+
+/* GAME GRID */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5vmin;
+    margin: 3vmin 0;
+}
+
+/* BOXES */
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    background-color: #FFFFFF;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.25);
+    font-size: 8vmin;
+    color: #92400E;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+}
+
+/* RESET BUTTON */
+#reset-btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1.2rem;
+    background-color: #FFFFFF;
+    color: #1F2937;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+}
+
+#reset-btn:hover {
+    transform: translateY(-2px);
+    background-color: #F3F4F6;
+}
+
+/* NEW GAME BUTTON */
+#new-btn {
+    padding: 0.6rem 1.4rem;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #60A5FA, #3B82F6);
+    color: white;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(59,130,246,0.3);
+    transition: all 0.2s ease;
+}
+
+#new-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(59,130,246,0.4);
+}
+
+/* WINNER OVERLAY */
+.msg-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: #EAD7A1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+
+    z-index: 1000;
+}
+
+/* WINNER TEXT */
+#msg {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #1F2937;
+}
+
+/* HIDE CLASS */
+.hide {
+    display: none;
+}
+
+/* OPTIONAL: X & O COLORS */
+.X {
+    color: #DC2626;
+}
+
+.O {
+    color: #2563EB;
+}
